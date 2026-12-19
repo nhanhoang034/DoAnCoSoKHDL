@@ -1,0 +1,13 @@
+--- BẢNG THỐNG KÊ PHÂN PHỐI CƯỜNG ĐỘ MƯA & TRỌNG SỐ MẤT MÁT (TẬP TRAIN ROI) ---
+Tổng số điểm ảnh khảo sát trên tập Train: 108,527,616
+Trung bình & Độ lệch chuẩn dBZ (Train): Mean = 1.684 dBZ | Std = 6.511 dBZ
+Cường độ mưa trung bình khi có mưa (>= 0.5 mm/h): 5.81 mm/h
+
+Cấp cường độ mưa (mm/h)  |    Số điểm ảnh |  Tỷ lệ (%) | Trọng số w_k
+----------------------------------------------------------------------
+Không mưa (< 0.5)        |    104,180,475 |   95.9944% |         1.00
+Mưa nhỏ (0.5 - 2)        |      2,418,893 |    2.2288% |         6.56
+Mưa vừa (2 - 5)          |        999,807 |    0.9212% |        10.21
+Mưa to (5 - 15)          |        530,692 |    0.4890% |        14.01
+Mưa rất to (15 - 30)     |        203,936 |    0.1879% |        15.00
+Cực đoan (>= 30)         |        193,813 |    0.1786% |        15.00

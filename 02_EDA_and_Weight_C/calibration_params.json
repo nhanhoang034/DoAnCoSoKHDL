@@ -1,0 +1,58 @@
+{
+    "roi_box": {
+        "y_start": 72,
+        "y_end": 200,
+        "x_start": 48,
+        "x_end": 176,
+        "size_km": 128
+    },
+    "zr_relation": {
+        "a": 300.0,
+        "b": 1.4,
+        "r_max": 100.0,
+        "min_dbz": 10.0
+    },
+    "rain_thresholds_mmh": [
+        0.5,
+        2.0,
+        5.0,
+        15.0,
+        30.0
+    ],
+    "class_names": [
+        "Không mưa (< 0.5)",
+        "Mưa nhỏ (0.5 - 2)",
+        "Mưa vừa (2 - 5)",
+        "Mưa to (5 - 15)",
+        "Mưa rất to (15 - 30)",
+        "Cực đoan (>= 30)"
+    ],
+    "train_pixel_counts": [
+        104180475,
+        2418893,
+        999807,
+        530692,
+        203936,
+        193813
+    ],
+    "train_pixel_ratios_pct": [
+        95.9944,
+        2.2288,
+        0.9212,
+        0.489,
+        0.1879,
+        0.1786
+    ],
+    "calibrated_loss_weights": [
+        1.0,
+        6.56,
+        10.21,
+        14.01,
+        15.0,
+        15.0
+    ],
+    "weight_formula": "w_k = clip(sqrt(p_0 / p_k), 1.0, 15.0)",
+    "train_dbz_mean": 1.6839,
+    "train_dbz_std": 6.5107,
+    "train_mean_rain_when_raining_mmh": 5.8082
+}
