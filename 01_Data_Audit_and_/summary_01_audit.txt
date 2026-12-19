@@ -1,0 +1,15 @@
+--- BÁO CÁO KIỂM TOÁN TÍNH LIÊN TỤC THỜI GIAN ---
+Tháng 06/2025: Lý thuyết = 4320 | Thực tế = 4320 | Thiếu = 0
+Tháng 08/2025: Lý thuyết = 4464 | Thực tế = 4458 | Thiếu = 6
+
+Chi tiết các đợt đứt gãy dữ liệu (1 đợt):
+ - Đợt 1: 2025-08-24 01:10 -> 02:00 UTC (6 khung = 60 phút) => Cắt đoạn chuỗi (>= 30 phút)
+
+--- KIỂM TRA CHẤT LƯỢNG GIÁ TRỊ PHẢN XẠ (TRƯỚC LỌC NHIỄU) ---
+ - Giá trị nhỏ nhất (Min): -32.33 dBZ
+ - Giá trị lớn nhất (Max): 66.46 dBZ
+ - Tỷ lệ điểm ảnh có tín hiệu (> 0 dBZ): 7.77%
+ - Tỷ lệ điểm ảnh nhiễu yếu (0 < dBZ < 10): 1.92%
+ - Tỷ lệ điểm ảnh vượt trần vật lý (> 65 dBZ): 0.0000%
+
+Tổng số khung hình sạch sau xử lý: 8778 (Đã nội suy bổ sung 0 khung)
