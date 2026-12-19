@@ -1,0 +1,13 @@
+=== TỔNG HỢP KẾT QUẢ DỰ BÁO MƯA NGÀY 28/08/2025 (+10p -> +60p) ===
+Số mốc t0 đánh giá trọn vẹn +60p: 144
+Giá trị phản xạ lớn nhất quan sát trong ngày: 63.46 dBZ
+Diện tích mưa >= 35 dBZ lớn nhất quan sát: 4670.0 km2
+Diện tích mưa >= 45 dBZ lớn nhất quan sát: 712.0 km2
+
+--- Trung bình sai số & CSI (ngưỡng 35 dBZ) theo tầm dự báo ---
+Horizon +10p | MAE tb = 1.05 dBZ | RMSE tb = 3.37 dBZ | CSI@35dBZ tb = 0.213
+Horizon +20p | MAE tb = 1.57 dBZ | RMSE tb = 4.45 dBZ | CSI@35dBZ tb = 0.116
+Horizon +30p | MAE tb = 1.94 dBZ | RMSE tb = 5.12 dBZ | CSI@35dBZ tb = 0.074
+Horizon +40p | MAE tb = 2.23 dBZ | RMSE tb = 5.60 dBZ | CSI@35dBZ tb = 0.046
+Horizon +50p | MAE tb = 2.45 dBZ | RMSE tb = 5.95 dBZ | CSI@35dBZ tb = 0.031
+Horizon +60p | MAE tb = 2.62 dBZ | RMSE tb = 6.22 dBZ | CSI@35dBZ tb = 0.022
